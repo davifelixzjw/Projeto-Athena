@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha estante | Athena Leitura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="acesso-conteudo" style="min-height:100vh">
+        <div class="acesso-card">
+            <h1>Olá, <span id="nome-usuario">leitor(a)</span>! 📚</h1>
+            <p class="acesso-subtitulo">Você está logada. Esta é a sua estante.</p>
+            <button id="btn-sair" class="btn btn-primario btn-grande">Sair</button>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="js/protecao.js"></script>
+</body>
+</html>
